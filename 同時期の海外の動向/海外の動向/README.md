@@ -4,9 +4,9 @@
 
 ## 企業別資料
 - [Agfa](Agfa.md)
-- [Eastman Kodak](Kodak.md)
-- [Leitz / Leica](Leica.md)
-- [Carl Zeiss](Zeiss.md)
+- [Kodak](Kodak.md)
+- [Leica](Leica.md)
+- [Zeiss](Zeiss.md)
 - [Pentacon / Praktica](Pentacon_Praktica.md)
 - [KMZ / Zenit](KMZ_Zenit.md)
 - [Arsenal / Kiev](Arsenal_Kiev.md)
@@ -14,10 +14,13 @@
 - [Canon](Canon.md)
 - [Minolta](Minolta.md)
 - [Konica](Konica.md)
-- [Asahi Optical / Pentax](Pentax.md)
+- [Pentax](Pentax.md)
 - [Olympus](Olympus.md)
 - [Ricoh](Ricoh.md)
-- [Polaroid Corporation](Polaroid.md)
-- [Yashica / Kyocera](Yashica.md)
+- [Polaroid](Polaroid.md)
+- [Yashica](Yashica.md)
+- [Fujifilm](Fujifilm.md)
+- [Sony](Sony.md)
+- [Chinon](Chinon.md)
 
 企業間比較に使う背景資料です。中国側との具体的な協業は[海外との協業](../海外との協業/README.md)に分けました。
