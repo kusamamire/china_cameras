@@ -24,3 +24,22 @@
 - 同じ公刊地方志内に投資外貨額400万米ドルと430万米ドルの差があります。年鑑の契約額300万米ドル＋人民元100万元とは、集計期間・対象費目が異なる可能性があります。
 - 後年の製品回顧にあるOptima 2746との機種対応は、地方志・年鑑が直接書く範囲を越えます。
 - URLの存在、ページ表示、機関・出版物の性格を確認しても、契約原本の閲覧や記載数字の独立監査を意味しません。
+
+
+## Minolta・上海海鸥案件
+
+| ID | 出典 | 資料種別・記載内容 | URL |
+|---|---|---|---|
+| OV-M01 | 上海海鸥数码照相机有限公司「关于我们・发展历程」 | 海鸥公式沿革。1984年のMinoltaとのX-300初回交渉、1986年第一段階技術移転契約・組立ライン・初回組立、1988年国産化・輸出重点化、1989年DF-300検収、1991年2453協定を記載 | https://www.seagull-digital.com/gywm |
+| OV-M02 | コニカミノルタ「詳しい沿革」 | 企業公式沿革。Minolta X-7、1985年α-7000、1994年社名変更、中国での複写機生産など | https://www.konicaminolta.com/jp-ja/corporate/history-timeline03.html |
+| OV-M03 | コニカミノルタオプト「コニカミノルタグループの事業会社 コニカミノルタオプト（株）」2006年9月8日 | 企業発表。上海光学会社の1994年10月設立、2006年時点の事業内容・100％出資関係 | https://www.konicaminolta.com/jp-ja/newsroom/2006/pdf/0908_01.pdf |
+| OV-M04 | 新浪科技「柯尼卡、美能达重组“预备跑” 美能达将消失？」2003年4月4日 | 中国メディア報道。上海海鸥とMinoltaが1994年にカメラ生産会社を設立したと記載。設立当初の登記・資本比率を示す公文書ではない | https://tech.sina.com.cn/it/m/2003-04-04/1044175732.shtml |
+| OV-M05 | Konica Minolta “History - Corporate Information” | 英語版企業史。α-7000を交換レンズ式の本格AF一眼レフとして記述 | https://www.konicaminolta.com/global-en/corporate/history-timeline03.html |
+| OV-M06 | Optiksammlung, “Minolta X-300” | 収集・機種資料。X-300のモデル導入年・メーカーを記載 | https://www.optiksammlung.de/Minolta/MinoltaX300.html |
+| OV-M07 | South China Morning Post, “Minolta shifts bulk of production to Shanghai” | 2001年報道。Minoltaと上海海鸥の現地協力関係を報道。1994年の出資構成を示す資料ではない | https://www.scmp.com/article/361265/minolta-shifts-bulk-production-shanghai |
+
+### Minolta資料の注意
+
+- 海鸥公式サイトは現行会社による後年の沿革公開であり、契約原本・当時の日報ではありません。
+- 2006年公式資料が示す100％出資は2006年時点です。1994年の設立時の出資構成へそのまま遡及しません。
+- 1986年X-300組立ライン、1991年2453ライン、1994年上海法人は対象・時期・法的関係を分けています。
