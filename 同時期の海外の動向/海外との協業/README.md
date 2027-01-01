@@ -14,7 +14,7 @@
 - [Yashica / Kyocera × 東莞石龍](Yashica_Dongguan.md)
 - [Kodak × 海鸥 / 上海大海](Kodak_Seagull.md)
 - [Kodakの中国既存カメラ製造施設](Kodak_China_Camera_Facilities.md)
-- [香港宝源基业 × 北京](Baoyuan_Beijing.md)
+- [香港宝源系 × 北京](Baoyuan_Beijing.md)
 - [台湾企業 × 青島青騰 / TOMA](Taiwan_TOMA_Qingdao.md)
 - [上海照相機総廠 × 普利华](Pulihua_Shanghai.md)
 - [常州照相機総廠 × 香港企業](Changzhou_HongKong.md)
