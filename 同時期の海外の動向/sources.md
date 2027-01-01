@@ -226,3 +226,24 @@
 - Kodak Electronics Products (Shanghai) Co., Ltd.とShanghai Da Hai Camera Co., Ltd.は資料上別法人です。Flextronics移管の対象を上海大海の工場と断定しません。
 - 1998年に報道された写真感光材料合意、Kodak既存二施設、海鸥訪問・協議、上海大海合弁を相互に混同しません。
 - 2013年の清算手続中という注記は清算完了や中国での法人抹消を意味しません。
+
+
+## Kodak・中国既存カメラ関連施設
+
+| ID | 出典 | 資料種別・記載内容 | URL |
+|---|---|---|---|
+| OV-KF01 | Rochester Business Journal, “Kodak plans to invest $1 billion in China,” 1998年3月23日 | 同時代の米国業界紙。Kodakが中国内に35mmカメラ、電子部品、写真処理機器を製造する二施設をすでに持つと報道。施設名・所在地は示さない | https://rbj.net/1998/03/23/kodak-plans-to-invest1-billion-in-china/ |
+| OV-KF02 | Eastman Kodak Company, 1996年期 Form 10-K, Exhibit (21), SEC提出 | 企業の年次報告書。1996年末時点の連結子会社一覧にKodak Electronic Products (Shanghai) Co., Ltd.とKodak Photographic Equipment (Shanghai) Co., Ltd.を掲載。施設名と法人の直接対応までは示さない | https://www.sec.gov/Archives/edgar/data/31235/000003123597000001/0000031235-97-000001.txt |
+| OV-KF03 | 中国文化办公设备制造行业协会「我国彩扩机工业回眸与展望」2009年 | 業界団体の回顧。1996年にKodakが上海索维尼公司を買収して柯达影像器材（上海）有限公司を設立し、1998年に彩色照片扩印设备を900余套生産したと記載 | https://www.ccoea.org.cn/newsall/20091019/20091019102608_1.html |
+| OV-KF04 | China Rights Forum No. 1, 2003, “Eastman Kodak Co.” | 2000年頃のKodak中国事業を整理する二次資料。機器製造工場三つ、光学合弁、浦東の電子回路基板・自動カメラ工場、上海のフィルム処理設備工場を記載。施設名の対応は示さない | https://www.hrichina.org/sites/default/files/PDFs/CRF.1.2003/OlySponsors.pdf |
+| OV-KF05 | 南方都市報取材「98协议」已经到期 柯达临危启动非典攻略, 2003年6月25日 | Kodak中国幹部への同時代取材。Kodakは1995年から上海で建厂、民生デジタルカメラは中国生産で主に上海工場と説明。工場法人・個別型式は示さない | https://tech.sina.com.cn/it/m/2003-06-25/1125202110.shtml |
+| OV-KF06 | 『21世纪经济报道』「柯达数码相机工厂出售余震」, Sohu転載, 2006年8月5日 | 同時代の経済紙報道。Kodak Electronics (Shanghai)の工場とデジタルカメラ製造移管、上海のカメラ棟と医療画像・スキャナ棟を記載。会社全体の清算ではない | https://business.sohu.com/20060805/n244632757.shtml |
+| OV-KF07 | 新浪科技「柯达拆割数码相机制造 中国生产基地即将易手」2006年8月3日 | 移管時の報道。Flextronicsへの移管対象に柯达电子（上海）有限公司のカメラ製造設備・従業員が含まれると記載。上海大海とは別法人 | https://tech.sina.com.cn/it/2006-08-03/18141069805.shtml |
+
+### Kodak既存施設資料の注意
+
+- 1998年の同時代報道は二施設の実在を述べますが、法人・市・住所を示しません。SEC一覧の上海法人二社を同報道の二施設と断定しません。
+- 中国文化办公设备制造行业协会は、写真処理設備の前身を上海索维尼公司とする後年の業界回顧です。Kodak Photographic Equipment (Shanghai)との法的同一性を示す登記資料は未取得です。
+- China Rights Forumの三工場記載と1998年の二施設記載では施設数が異なります。数え方・対象時点の違いを解消できていません。
+- 個別35mm機種、光学合弁会社の正式名称、各施設の住所・操業開始終了日は未確認です。
+- 2006年のKodak Electronic Products上海拠点の製造移管を、上海大海の工場やKodak中国法人全体の解散と混同しません。
