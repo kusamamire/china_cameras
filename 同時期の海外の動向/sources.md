@@ -77,7 +77,7 @@
 | OV-H05 | RICOH IMAGING, “ASAHI PENTAX K1000” | 企業公式製品アーカイブ。1976年登場、1997年まで販売、当初輸出向け、日本国内取扱い開始は1986年と記載 | https://www.ricoh-imaging.co.jp/english/pentax/pentaxhistory/archives/cameras/asahi_pentax_K1000.html |
 | OV-H06 | 国产相机档案「珠江」機種一覧 | 後年の製品・現物索引。珠江S-207の機種名と四川明光機械廠の帰属表示を掲載。製造年・契約範囲の一次根拠にはしない | https://www.chinesecamera.com/cameras/83/ |
 | OV-H07 | RICOH IMAGING「PENTAX HISTORY／製品史」 | 企業公式年表。LX、ME-F、PC35AF、PENTAX 645、Pシリーズ、SFX、Z-1等の発売時期を確認 | https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/course/ |
-| OV-H08 | 《参考消息》「日本相机厂商与中国签订技术合作合同」共同社記事、1985年1月25日 | 同時代報道の後年転載・検索記録。旭光学と小西六が1984年に中国と締結した技術協力契約に生産設備輸出を含むとする広い業界情報。華蓥五工場やK1000案件の相手先を特定する資料ではない | https://www.reference-news.com/（紙面・記事番号の原本再確認が必要） |
+| OV-H08 | 《参考消息》第2版「日本照相机厂家积极打入中国市场」共同社・東京、1985年1月18日電 | 1985年1月25日付の同時代紙面を公開する電子アーカイブ。旭光学と小西六が前年に中国と生産設備輸出を含む技術協力契約を結んだと報道。華蓥五工場・K1000案件の相手先は特定しない | https://cn.govopendata.com/cankaoxiaoxi/1985/01/25/2/ | |
 
 ### Pentax・華蓥山案件資料の注意
 
