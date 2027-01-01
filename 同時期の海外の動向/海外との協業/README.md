@@ -16,7 +16,7 @@
 - [Kodakの中国既存カメラ製造施設](Kodak_China_Camera_Facilities.md)
 - [香港宝源系 × 北京](Baoyuan_Beijing.md)
 - [台湾企業 × 青島青騰 / TOMA](Taiwan_TOMA_Qingdao.md)
-- [上海照相機総廠 × 普利华](Pulihua_Shanghai.md)
+- [台湾普立尔 / Premier × 上海照相機総廠](Pulihua_Shanghai.md)
 - [常州照相機総廠 × 香港企業](Changzhou_HongKong.md)
 - [香港宇宙電子 × 福州](Cosmic_Fuzhou.md)
 - [香港永按祥・華闽 × 福州飛躍](Fuzhou_Flying_Huamin_Yongxiang.md)
