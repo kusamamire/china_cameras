@@ -18,7 +18,7 @@
 - [Olympus](Olympus.md)
 - [Ricoh](Ricoh.md)
 - [Polaroid](Polaroid.md)
-- [Yashica](Yashica.md)
+- [Yashica / Kyocera](Yashica.md)
 - [Fujifilm](Fujifilm.md)
 - [Sony](Sony.md)
 - [Chinon](Chinon.md)
