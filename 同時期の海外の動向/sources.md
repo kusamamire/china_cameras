@@ -30,19 +30,25 @@
 
 | ID | 出典 | 資料種別・記載内容 | URL |
 |---|---|---|---|
-| OV-M01 | 上海海鸥数码照相机有限公司「关于我们・发展历程」 | 海鸥公式沿革。1984年のMinoltaとのX-300初回交渉、1986年第一段階技術移転契約・組立ライン・初回組立、1988年国産化・輸出重点化、1989年DF-300検収、1991年2453協定を記載 | https://www.seagull-digital.com/gywm |
-| OV-M02 | コニカミノルタ「詳しい沿革」 | 企業公式沿革。Minolta X-7、1985年α-7000、1994年社名変更、中国での複写機生産など | https://www.konicaminolta.com/jp-ja/corporate/history-timeline03.html |
-| OV-M03 | コニカミノルタオプト「コニカミノルタグループの事業会社 コニカミノルタオプト（株）」2006年9月8日 | 企業発表。上海光学会社の1994年10月設立、2006年時点の事業内容・100％出資関係 | https://www.konicaminolta.com/jp-ja/newsroom/2006/pdf/0908_01.pdf |
-| OV-M04 | 新浪科技「柯尼卡、美能达重组“预备跑” 美能达将消失？」2003年4月4日 | 中国メディア報道。上海海鸥とMinoltaが1994年にカメラ生産会社を設立したと記載。設立当初の登記・資本比率を示す公文書ではない | https://tech.sina.com.cn/it/m/2003-04-04/1044175732.shtml |
-| OV-M05 | Konica Minolta “History - Corporate Information” | 英語版企業史。α-7000を交換レンズ式の本格AF一眼レフとして記述 | https://www.konicaminolta.com/global-en/corporate/history-timeline03.html |
-| OV-M06 | Optiksammlung, “Minolta X-300” | 収集・機種資料。X-300のモデル導入年・メーカーを記載 | https://www.optiksammlung.de/Minolta/MinoltaX300.html |
-| OV-M07 | South China Morning Post, “Minolta shifts bulk of production to Shanghai” | 2001年報道。Minoltaと上海海鸥の現地協力関係を報道。1994年の出資構成を示す資料ではない | https://www.scmp.com/article/361265/minolta-shifts-bulk-production-shanghai |
+| OV-M01 | 上海海鸥数码照相机有限公司「关于我们・发展历程」 | 海鸥公式沿革。1984年のMinoltaとのX-300初回協議、1986年第一段階技術移転契約・組立ライン・初回組立、1988年国産化・輸出重点化、1989年DF-300検収、1991年2453協定とライン開設を記載 | https://www.seagull-digital.com/gywm |
+| OV-M02 | Minolta Co., Ltd. 2001年度年次報告書 | 企業公式資料。Shanghai Minolta Optical Products Co., Ltd.を資本金900万米ドル、光学製品事業、Minolta持分77.5％として掲載 | https://www.konicaminolta.com/shared/changeable/investors/include/fr/pdf/2001_h13/minolta/2001fr_c.pdf |
+| OV-M03 | Konica Minolta “Reorganization and Integration of Overseas Subsidiaries,” 2003年9月30日 | 企業公式発表。Shanghai Minolta Optical Products Co., Ltd.からKonica Minolta Optical Products (SHANGHAI) Co., Ltd.への社名変更を記録 | https://www.konicaminolta.com/about/releases/2003/0930_01_01.html |
+| OV-M04 | 新浪科技「柯尼卡、美能达重组“预备跑” 美能达将消失？」2003年4月4日 | 中国メディア報道。上海海鸥とMinoltaが1994年にカメラ生産会社「上海美能达光学仪器有限公司」を設立したと記載。設立当初の登記・資本比率を示す公文書ではない | https://tech.sina.com.cn/it/m/2003-04-04/1044175732.shtml |
+| OV-M05 | Konica Minolta Opto「コニカミノルタグループの事業会社 コニカミノルタオプト（株）」2006年9月8日 | 企業公式発表。後継名称の光学会社の1994年10月設立、資本金1,400万米ドル、100％出資、当時の事業を記載 | https://www.konicaminolta.com/jp-ja/newsroom/2006/pdf/0908_01.pdf |
+| OV-M06 | 第一财经日报「上海柯美光学独资 海鸥退出」2006年9月11日 | 同時代の経済紙報道。上海海鸥の旧持分25％をKonica Minolta側へ売却したと報道。登記変更前後の公的株主名簿ではない | https://tech.sina.com.cn/digi/it/2006-09-11/00161128814.shtml |
+| OV-M07 | 《每日经济新闻》「海鸥退出 独资柯美上海彻底告别影像产品」2006年9月11日 | 同時代報道。2006年8月31日から上海松江会社が独資の新生産拠点として再稼働し、光学製品生産へ転換したと報道 | https://finance.sina.com.cn/chanjing/b/20060911/09592902641.shtml |
+| OV-M08 | The Japan Times, “Minolta to make parts in Shanghai,” 2001年9月14日 | 同時代報道。Shanghai Minolta Precision Optics Co.をMinolta70％、現地カメラメーカー30％の別合弁として紹介。コンパクトカメラ用レンズ・ファインダー等の生産を予定。現地側の正式社名は記事にない | https://www.japantimes.co.jp/news/2001/09/14/business/minolta-to-make-parts-in-shanghai/ |
+| OV-M09 | Konica Minolta 2005年度第2四半期報告書 | 企業公式資料。2005年4月1日にKonica Minolta Optical Technologies (SHANGHAI) Co., Ltd.がOptical Products (SHANGHAI) Co., Ltd.へ合併したと注記 | https://www.konicaminolta.com/shared/changeable/investors/include/fr/pdf/2006_h18/2q_2006fr_all.pdf |
+| OV-M10 | South China Morning Post, “Minolta shifts bulk of production to Shanghai,” 2001年10月26日 | 同時代報道。Minoltaの上海への生産移管と上海海鸥との協力関係に言及。1994年会社の出資構成を示す資料ではない | https://www.scmp.com/article/361265/minolta-shifts-bulk-production-shanghai |
+| OV-M11 | Konica Minolta Holdings, Inc. 2003年企業案内・海外拠点一覧 | 企業公式資料。Shanghai Minolta Optical Products Co., Ltd.とShanghai Minolta Precision Optics Co., Ltd.を別々の会社として掲載 | https://www.konicaminolta.jp/about/investors/pdf/ar/konicaminolta/ar2003/ar2003.pdf |
 
 ### Minolta資料の注意
 
-- 海鸥公式サイトは現行会社による後年の沿革公開であり、契約原本・当時の日報ではありません。
-- 2006年公式資料が示す100％出資は2006年時点です。1994年の設立時の出資構成へそのまま遡及しません。
-- 1986年X-300組立ライン、1991年2453ライン、1994年上海法人は対象・時期・法的関係を分けています。
+- 海鸥公式沿革は現行会社が公開する後年の社史で、契約原本や当時の操業日誌ではありません。1984〜91年の記載を契約書の全文確認と同等には扱いません。
+- 1994年の中国報道にある中国語社名と、Minolta／Konica Minolta資料の英語法人名を結び付ける根拠は、設立年月と2003年の公式社名変更記録を合わせたものです。会社登記簿での同一法人確認は未了です。
+- 2001年年次報告書のMinolta持分77.5％と、2006年報道の海鸥持分25％は単純合算すると102.5％になり、同一時点の直接持分として整合しません。時点差、持分定義、増資・株式移動または報道の誤差を裏付ける株主名簿が未取得のため、どちらも資料記載値として保持します。
+- Shanghai Minolta Precision Opticsは2001年設立の別法人として扱います。現地カメラメーカーの正式名を示す同時代の登記記録は確認できていません。
+- 2005年の合併注記は光学技術会社と光学製品会社の再編を示します。1994年時点の出資比率やX-300技術契約の条件を説明する資料ではありません。
 
 ## Pentax・甘光案件
 
