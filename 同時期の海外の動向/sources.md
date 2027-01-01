@@ -180,7 +180,7 @@
 | OV-YD05 | Kyocera, *Form 20-F 2003* | SEC提出企業年次報告。Kyocera、Yashica、Contaxのブランド地域区分を説明し、東莞石龍の合弁会社でデジタルカメラ生産を拡大したと記載 | https://www.sec.gov/Archives/edgar/data/57083/000119312503048643/d20f.htm |
 | OV-YD06 | Kyocera, *Form 20-F 2004* | SEC提出企業年次報告。Dongguan Shilong Kyocera Optics Co., Ltd.をKyocera 90％出資の光学機器製造販売会社として掲載。2004年時点の情報 | https://www.sec.gov/Archives/edgar/data/57083/000119312504159087/d20f.htm |
 | OV-YD07 | Kyocera, *Form 20-F 2005* | SEC提出企業年次報告。2005年度にフィルム・デジタルカメラを含むカメラ事業を大幅縮小し、光学部品へ重点を移す決定を記載。石龍の生産終了日を示さない | https://www.sec.gov/Archives/edgar/data/57083/000119312505186437/d20f.htm |
-| OV-YD08 | Kyocera, *Form 20-F 2006* | SEC提出企業年次報告。カメラ事業縮小過程と東莞拠点の事業分類を確認する企業資料。工場別の最終カメラ生産日は示さない | https://www.sec.gov/Archives/edgar/data/57083/000119312506154026/d20f.htm |
+| OV-YD08 | Kyocera, *Form 20-F 2006* | SEC提出企業年次報告。カメラ事業縮小過程と東莞拠点の事業分類を確認する企業資料。工場別の最終カメラ生産日は示さない | https://www.sec.gov/Archives/edgar/data/57083/000119312506138803/d20f.htm |
 | OV-YD09 | Kyocera, *Form 20-F 2007* | SEC提出企業年次報告。Kyoceraグループの事業・子会社構成の後年照合資料。石龍のカメラライン終了日を示す資料ではない | https://www.sec.gov/Archives/edgar/data/57083/000119312507149596/d20f.htm |
 | OV-YD10 | Kyocera, *Integrated Report 2019* | 企業公式統合報告書。消費者向けカメラ事業を2007年3月期に終了したと回顧。グループ全体の撤退時期として使用し、石龍の個別工場閉鎖と同一視しない | https://ungc-production.s3.us-west-2.amazonaws.com/attachments/cop_2020/482071/original/kyocera_interep_2019light_eng%28%E4%BD%8E%E8%A7%A3%E5%83%8F%E5%BA%A6%29.pdf |
 | OV-YD11 | Kyocera, “Asia — Kyocera Group Global Network” | 現行企業公式拠点一覧。Dongguan Shilong KYOCERAとKYOCERA OPTEC (Dongguan)の現在の事業概要を掲載。歴史上の旧合弁会社との法的継承は別途確認が必要 | https://global.kyocera.com/company/location_gl/region/area/asia.html |
