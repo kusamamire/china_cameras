@@ -167,3 +167,33 @@
 - デジタルカメラ開始月・2020年の生産数は一次報告の直接閲覧に至っていません。媒体数ではなく一次資料への到達状況で確度を判定します。
 - 2022年の「生産終了」、工場閉鎖予定、工場の事後報道、法人の登記上の解散・抹消を別の状態として扱います。
 - この法人はCanonグループの中国製造拠点として記録し、Canon北京案件の技術協力・組立と混同しません。
+
+
+## Yashica / Kyocera・東莞石龍案件
+
+| ID | 出典 | 資料種別・記載内容 | URL |
+|---|---|---|---|
+| OV-YD01 | Kyocera, “1990-” corporate history | 企業公式年表。Dongguan Shilong Kyocera Optics Co., Ltd.を1995年7月設立と記録し、現在名をDongguan Shilong Kyocera Co., Ltd.と併記 | https://global.kyocera.com/company/history/1990yrs.html |
+| OV-YD02 | Kyocera, *CSR Report 2010*, pp.22–23 | 企業公式CSR回顧。香港のグループ会社が1987年にコンパクトカメラ委託生産を開始、石龍の前身事業を1987年、Kyocera Opticsの設立を1995年と記す。2001年の新拠点移転と、2010年時点の製品群も掲載 | https://global.kyocera.com/sustainability/catalog/pdf/2010/all.pdf#page=22 |
+| OV-YD03 | 南方+「鎏金岁月⑧丨‘从过去到现在，做好服务才是最重要的’」2024年11月26日 | 石龍地域の企業関係者への聞き取りを含む回顧記事。1987年の香港环球光学・粤龙实业協力、YASHICA機械式カメラ組立、従業員・投資規模、1996年の合弁化と部品製造を説明。契約・登記原本ではない | https://static.nfnews.com/content/202411/26/c10286134.html?enterColumnId=87 |
+| OV-YD04 | 飯島正義「デジタルカメラメーカーの海外生産と下請組立企業—長野県諏訪地域を中心として—」『経済集志』第42巻、2012年 | 大学紀要の産業研究。香港UOIの1967年設立、東莞石龍への1987年委託、1996年7月合弁設立、同年10月のKyoceraブランド機生産販売を記述。設立年と合弁化の記録に差があるため後年の二次研究として扱う | https://www.eco.nihon-u.ac.jp/center/economic/publication/journal/pdf/42/42-1-5.pdf |
+| OV-YD05 | Kyocera, *Form 20-F 2003* | SEC提出企業年次報告。Kyocera、Yashica、Contaxのブランド地域区分を説明し、東莞石龍の合弁会社でデジタルカメラ生産を拡大したと記載 | https://www.sec.gov/Archives/edgar/data/57083/000119312503048643/d20f.htm |
+| OV-YD06 | Kyocera, *Form 20-F 2004* | SEC提出企業年次報告。Dongguan Shilong Kyocera Optics Co., Ltd.をKyocera 90％出資の光学機器製造販売会社として掲載。2004年時点の情報 | https://www.sec.gov/Archives/edgar/data/57083/000119312504159087/d20f.htm |
+| OV-YD07 | Kyocera, *Form 20-F 2005* | SEC提出企業年次報告。2005年度にフィルム・デジタルカメラを含むカメラ事業を大幅縮小し、光学部品へ重点を移す決定を記載。石龍の生産終了日を示さない | https://www.sec.gov/Archives/edgar/data/57083/000119312505186437/d20f.htm |
+| OV-YD08 | Kyocera, *Form 20-F 2006* | SEC提出企業年次報告。カメラ事業縮小過程と東莞拠点の事業分類を確認する企業資料。工場別の最終カメラ生産日は示さない | https://www.sec.gov/Archives/edgar/data/57083/000119312506154026/d20f.htm |
+| OV-YD09 | Kyocera, *Form 20-F 2007* | SEC提出企業年次報告。Kyoceraグループの事業・子会社構成の後年照合資料。石龍のカメラライン終了日を示す資料ではない | https://www.sec.gov/Archives/edgar/data/57083/000119312507149596/d20f.htm |
+| OV-YD10 | Kyocera, *Integrated Report 2019* | 企業公式統合報告書。消費者向けカメラ事業を2007年3月期に終了したと回顧。グループ全体の撤退時期として使用し、石龍の個別工場閉鎖と同一視しない | https://ungc-production.s3.us-west-2.amazonaws.com/attachments/cop_2020/482071/original/kyocera_interep_2019light_eng%28%E4%BD%8E%E8%A7%A3%E5%83%8F%E5%BA%A6%29.pdf |
+| OV-YD11 | Kyocera, “Asia — Kyocera Group Global Network” | 現行企業公式拠点一覧。Dongguan Shilong KYOCERAとKYOCERA OPTEC (Dongguan)の現在の事業概要を掲載。歴史上の旧合弁会社との法的継承は別途確認が必要 | https://global.kyocera.com/company/location_gl/region/area/asia.html |
+| OV-YD12 | 南方财经全媒体「透视东莞镇域经济｜石龙：百年商贸名镇如何再振兴？」2023年5月15日 | 石龍地域経済に関する報道。1987年の京瓷進出と、1996年からの粤龙实业との合弁化の説明を掲載。現地政府関係者・企業関係者の発言を含む後年資料 | https://m.21jingji.com/article/20230515/herald/0089544ee26b7b6518c99ae76b6ab4f6.html |
+| OV-YD13 | Kyocera, “History — Optical Components” | 企業公式の光学事業沿革。Kyocera Optecの沿革と2001年のShilong Plant操業を掲載。石龍の民生カメラ完成品生産とは区別 | https://global.kyocera.com/prdct/optec/history.html |
+
+### Yashica / Kyocera・東莞石龍資料の注意
+
+- OV-YD01・02は企業公式の後年沿革であり、1987年の契約原本や現地法人の登記簿ではありません。
+- OV-YD03は地域関係者の聞き取りを含む回顧記事です。投資額・従業員数・役割分担は記事の記載として扱い、監査済み数値とはしません。
+- OV-YD04は日本大学紀要の研究論文です。詳細な時系列を示しますが、法人の登録原本を掲載した資料ではありません。
+- OV-YD05・06は企業がSECへ提出した年次報告です。デジタルカメラの工場生産拡大と2004年時点の90％出資を支える主要資料です。
+- 1995年設立、1996年7月合弁設立、1996年合弁化、1996年10月生産販売開始は、異なる出来事を指す可能性を残します。登記・合弁契約が未確認のため単一の年月にまとめません。
+- グループ全体のカメラ事業撤退（2007年3月期）と石龍の完成機ライン停止、法人登記の解散・継承は別の問いです。
+- Kyocera、Yashica、Contaxというブランドの使用地域情報を工場別のモデル帰属へ読み替えません。
+- 1987年の機械式カメラと2000年代のデジタルカメラについて、特定モデルの工場製造を示す一次資料は未取得です。
