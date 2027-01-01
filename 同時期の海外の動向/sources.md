@@ -197,3 +197,32 @@
 - グループ全体のカメラ事業撤退（2007年3月期）と石龍の完成機ライン停止、法人登記の解散・継承は別の問いです。
 - Kyocera、Yashica、Contaxというブランドの使用地域情報を工場別のモデル帰属へ読み替えません。
 - 1987年の機械式カメラと2000年代のデジタルカメラについて、特定モデルの工場製造を示す一次資料は未取得です。
+
+
+## Kodak・上海海鸥／上海大海デジタルカメラ案件
+
+| ID | 出典 | 資料種別・記載内容 | URL |
+|---|---|---|---|
+| OV-KD01 | Kodak, “Photography History” / “Milestones” | 企業公式史。1975年のデジタルカメラ試作、1991年DCS、2001年EasyShareなどを記載 | https://www.kodak.com/en/company/page/photography-history/ ; https://www.kodak.com/en/company/page/milestones/ |
+| OV-KD02 | 上海海鸥数码照相机有限公司「关于我们・发展历程」 | 現行の海鸥公式沿革。1997年の復旦大学・上海華越電子とのデジタルカメラ開発協力、1998年Kodak幹部の訪問・協議、2011年の現行会社設立を記載 | https://www.seagull-digital.com/gywm |
+| OV-KD03 | 『北京晚报』「柯达与海鸥合资生产数码相机」2001年6月9日、Sina転載 | 同時代報道。Kodakと海鸥親会社の合資備忘録、既存の上海大海合弁、2000年設立、Kodak80％・海鸥20％、双方の役割を記載 | https://tech.sina.com.cn/h/n/70568.shtml |
+| OV-KD04 | 新浪科技「柯达副总裁：目前不考虑在中国上市」2001年11月26日 | Kodakアジア地域幹部への同時代インタビュー。9月18日の達海プロジェクト式典、正式な生産開始を10月とする説明を記載 | https://finance.sina.com.cn/b/20011126/148143.html |
+| OV-KD05 | 新浪科技「人物：柯达‘守业者’史兆威巧解中国结」2002年6月10日 | Kodakデジタル部門幹部への取材。達海工場で生産するDX3500、DX3600、LS420、DX4900、部品現地化の取組を記載 | https://tech.sina.com.cn/it/m/2002-06-10/119682.shtml |
+| OV-KD06 | 南方日报「全球影像业巨头柯达图谋数码霸业」2002年2月2日、Sina転載 | 同時代報道。上海大海製DX3500 EasyShareの2002年1月中国全面発売を記載。世界市場での販売順位予測は当時の幹部発言として扱う | https://tech.sina.com.cn/it/w/2002-02-02/102098.shtml |
+| OV-KD07 | 新浪科技「柯达收复数码失地 建亚洲最大制造基地」2002年9月4日 | 同時代報道。浦東金橋の達海工場、投資額5,600万米ドル、80対20の出資、新たな三機種の生産計画を記載。払込実績、計画実現、最大規模の達成を示す証拠ではない | https://tech.sina.com.cn/h/n/2002-09-04/1443136637.shtml |
+| OV-KD08 | 中国消费者协会负责人答记者问、Sina転載「中消协负责人就柯达相机投诉事件答记者问」2006年9月8日 | 消費者協会による説明。Kodak側の回答としてLS443は2002年11月に検査後生産・販売を始め、2003年中頃に生産を停止したと記載 | https://tech.sina.com.cn/it/2006-09-08/094192862.shtml |
+| OV-KD09 | 「法院：柯达问题相机消费者退款要求依据不足」2008年6月30日、Sina転載 | 裁判報道。上海達海照相機有限公司がLS443の製造主体として訴訟当事者になったこと、2007年の提訴を記録 | https://finance.sina.com.cn/consume/20080630/11185037132.shtml |
+| OV-KD10 | Rochester Business Journal, “Kodak plans to invest $1 billion in China,” 1998年3月23日 | 同時代の米国業界紙。1998年の写真感光材料合意と、Kodakがすでに中国に二つのカメラ・電子部品・写真処理機器製造施設を持っていたと報道。施設名は特定しない | https://rbj.net/1998/03/23/kodak-plans-to-invest1-billion-in-china/ |
+| OV-KD11 | Eastman Kodak Company, 2011 proxy/exhibit 26 filing | SEC提出企業一覧。Shanghai Da Hai Camera Co., Ltd.をKodak (China) Investment Company Limited 75％、Kodak (China) Limited 25％の保有として記録。2001年報道の出資比率変更日を示さない | https://www.sec.gov/Archives/edgar/data/31235/000003123512000078/ekb26formandreport.htm |
+| OV-KD12 | Eastman Kodak Company, Exhibit 10.4, 2013年、Schedule “Equity Interests” | SEC提出の契約付属資料。上海大海をKodakグループ二社の75％・25％保有として掲げ、2013年8月21日時点で清算手続中と注記 | https://www.sec.gov/Archives/edgar/data/31235/000119312513438254/d613176dex104.htm |
+| OV-KD13 | “Kodak Announces Agreement With Flextronics for Design, Production and Distribution of its Consumer Digital Cameras,” 2006年8月 | 企業発表を転載する技術業界記事。Kodakの消費者向けデジタルカメラ製造移管と、Kodak Electronics Products (Shanghai) Co., Ltd.の業務対象を記載。上海大海とは別法人 | https://www.imaging-resource.com/ir-archive/show-reports/kodak-announces-agreement-with-flextronics-for-design-production-and-distribution-of-its-consumer-digital-cameras/ |
+
+### Kodak・上海海鸥／上海大海資料の注意
+
+- OV-KD03の2001年備忘録は、新たな上海大海法人の設立ではなく、前年設立の合弁会社の事業拡張と報じます。
+- 2001〜2002年の80％・20％と2011年のKodakグループ内75％・25％の差を、無説明のまま同じ時点の持分として扱いません。
+- DX3500等の製造機種は幹部インタビュー、LS443の製造は消費者協会資料と裁判報道に依拠します。個別の工場原簿やシリアル一覧は未取得です。
+- 2002年9月に報じられた追加三機種は計画です。実際に生産された機種として数えません。
+- Kodak Electronics Products (Shanghai) Co., Ltd.とShanghai Da Hai Camera Co., Ltd.は資料上別法人です。Flextronics移管の対象を上海大海の工場と断定しません。
+- 1998年に報道された写真感光材料合意、Kodak既存二施設、海鸥訪問・協議、上海大海合弁を相互に混同しません。
+- 2013年の清算手続中という注記は清算完了や中国での法人抹消を意味しません。
