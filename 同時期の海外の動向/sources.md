@@ -41,6 +41,7 @@
 | OV-M09 | Konica Minolta 2005年度第2四半期報告書 | 企業公式資料。2005年4月1日にKonica Minolta Optical Technologies (SHANGHAI) Co., Ltd.がOptical Products (SHANGHAI) Co., Ltd.へ合併したと注記 | https://www.konicaminolta.com/shared/changeable/investors/include/fr/pdf/2006_h18/2q_2006fr_all.pdf |
 | OV-M10 | South China Morning Post, “Minolta shifts bulk of production to Shanghai,” 2001年10月26日 | 同時代報道。Minoltaの上海への生産移管と上海海鸥との協力関係に言及。1994年会社の出資構成を示す資料ではない | https://www.scmp.com/article/361265/minolta-shifts-bulk-production-shanghai |
 | OV-M11 | Konica Minolta Holdings, Inc. 2003年企業案内・海外拠点一覧 | 企業公式資料。Shanghai Minolta Optical Products Co., Ltd.とShanghai Minolta Precision Optics Co., Ltd.を別々の会社として掲載 | https://www.konicaminolta.jp/about/investors/pdf/ar/konicaminolta/ar2003/ar2003.pdf |
+| OV-M12 | FilmPhotography.eu「Seagull DF-300」、Kamerastore「Seagull DF-300」 | 後年の機種解説・販売店資料。DF-300をMinolta X-300のライセンス生産機と説明。1989年の海鸥公式検収記録や契約範囲を示す一次資料ではない | https://filmphotography.eu/t/zh/seagull-df-300-2/ ; https://kamerastore.com/en-us/products/seagull-df-300-minolta-md |
 
 ### Minolta資料の注意
 
