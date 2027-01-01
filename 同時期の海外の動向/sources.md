@@ -43,3 +43,24 @@
 - 海鸥公式サイトは現行会社による後年の沿革公開であり、契約原本・当時の日報ではありません。
 - 2006年公式資料が示す100％出資は2006年時点です。1994年の設立時の出資構成へそのまま遡及しません。
 - 1986年X-300組立ライン、1991年2453ライン、1994年上海法人は対象・時期・法的関係を分けています。
+
+## Pentax・甘光案件
+
+| ID | 出典 | 資料種別・記載内容 | URL |
+|---|---|---|---|
+| OV-P01 | 中国文化办公设备制造行业协会「中国照相机工业60年发展回顾」 | 業界団体による2009年の回顧。甘光総廠と潘太克斯のPG系列協力生産を、1991〜2000年の業界調整期の説明中に記載。協力開始年、契約当事者の正式法人名、契約条件は示さない | https://www.ccoea.org.cn/standard/hyfzs20100301103449.html |
+| OV-P02 | 中国文化办公设备制造行业协会「文化办公机械行业‘十五’发展规划 2」 | 業界資料。甘肃光学仪器工业公司の輸入設備314台、PG系列135全自動照相機の生産、7系列・24品種、PGの国産化率80％超等を記載。設備供給元・集計年・算定方法は記載なし | https://www.ccoea.org.cn/standard/hygh20100305145708.html |
+| OV-P03 | 《甘肃省建筑工程总公司志》「甘肃光学仪器厂（现光学工业公司）工程」 | 甘肃省地方志系工事記録。臨夏工場の建設・操業、臨夏工場と蘭州段家灘の照相機厂建設を区別して記載。Pentax契約の記載ではない | https://www.gsdfszw.org.cn/zhy/gssjzxynj/gssjzzgsz/201707/P020171009623020079077.pdf |
+| OV-P04 | 《兰州晨报》梁峡林・孟祥林報道「甘肃光学仪器工业公司宣告破产」 | 2007年の報道を搜狐新聞が転載。破産清算終結と、公司傘下の兰州照相机厂等を記載。会社の正式な設立沿革やPG生産終了年を示す資料ではない | https://news.sohu.com/20070713/n251033048.shtml |
+| OV-P05 | 一起哔哔「PENTAX GANGUANG PG202／PG203」等の個人売買掲載 | 現物名・外装ブランド表記・販売時の商品説明の補助資料。製造年、技術導入契約、販売首位、受賞を立証する公的資料ではない | https://17bb.cn/reply/fMTU46MDAu ; https://17bb.cn/reply/dMTU54NjYu |
+| OV-P06 | Filming Lab「PENTAX Gan Guang PG-204」 | 販売店掲載。PG-204の現物流通・店側の仕様説明を確認する補助資料。メーカー取扱説明書の代替にはしない | https://www.hkfilminglab.com/product/pentax-gan-guang-pg-204-film-camera-boxset/ |
+| OV-P07 | RICOH IMAGING「PENTAX HISTORY／製品史」 | 企業公式製品史。旭光学前身の創業、1952年Asahiflex、1975年Kマウント、1980年代以降の製品年表を掲載 | https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/course/ |
+| OV-P08 | RICOH IMAGING「PENTAX LX」「PENTAX ME-F」製品アーカイブ | 企業公式製品資料。LX発売年1980年、ME-F発売年1981年と各機種の設計上の特徴を記載 | https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/archives/cameras/pentax_LX.html ; https://www.ricoh-imaging.co.jp/japan/pentax/pentaxhistory/archives/cameras/pentax_ME-F.html |
+
+### Pentax・甘光資料の注意
+
+- OV-P01は甘光と「潘太克斯」の協力生産を直接記載します。企業間関係の存在を示す業界史ですが、契約書・法的当事者・技術移転範囲を掲載していません。
+- OV-P02にある設備導入とPG系列は同じ企業項目で続けて記述されます。設備の納入者をPentaxと読む根拠にはなりません。
+- PG系列7系列・24品種、国産化率80％超は業界回顧上の数値です。基準年・分母・型式別の内訳は不明です。
+- 販売ページは現物の型式名・ブランド表記の補助に限定し、製品史や企業関係の主要根拠にしません。
+- RICOH IMAGINGの製品史は旭光学の製品展開を説明します。PG系列への技術供与との関係は別資料が必要です。
