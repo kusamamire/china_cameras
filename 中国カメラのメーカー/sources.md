@@ -82,17 +82,17 @@ S2・S4・S5・S6は市志・自治体・企業の別系統として扱える。
 |---|---|---|---|
 | A01 | 人民日报 1956-08-04 | 北京大来精机厂の小型機試作と工場協業の同時代報道 | https://zh.wikisource.org/zh/人民日報/1956/08/04 |
 | A02 | 人民日报 1956-07-03 | 天津公私合营照相机制造厂と七一型の同時代報道 | https://zh.wikisource.org/zh-hans/人民日报/1956/07/03 |
-| B01 | 杭州网「浙江省博物馆里的第一台照相机」 | 地域報道。浙江省の初期機と杭州製造の展示説明 | https://ori.hangzhou.com.cn/ornews/content/2024-03/29/content_8708798.htm |
-| B02 | 福州市党史方志「福州地方历史大事记」 | 地方史年表。福州カメラ関連企業・製品の地域記録 | https://fz.fjdsfzw.org.cn/wap/2023-06-21/content_126756.html |
+| B01 | 杭州网「探宝现场｜走进杭州高氏照相机博物馆，探宝浙江省第一台照相机」 | 地域報道。浙江省の初期機と杭州製造の展示説明 | https://ori.hangzhou.com.cn/ornews/content/2024-03/29/content_8708798.htm |
+| B02 | 福州史志网「中共福州地方史大事记——曲折发展的社会主义建设时期（1956年10月—1966年4月）」 | 地方史年表。福州カメラ関連企業・製品の地域記録 | https://fz.fjdsfzw.org.cn/wap/2023-06-21/content_126756.html |
 | B03 | 南京市档案馆「中国第一台国产电影放映机在南京诞生」 | 市档案機関記事。南京電影機械工場と映画機械沿革 | https://dag.nanjing.gov.cn/dawh/dags/202209/t20220929_3711943.html |
-| B04 | 哈尔滨市政协文史资料PDF | 地域史資料。ハルビンの工場・産業沿革。PDF内該当箇所を参照 | https://hrbzx.gov.cn/uploads/site2/20211118/70b5e86b00fd22ffdc7b04.pdf#page=271 |
+| B04 | 哈尔滨市政协文史资料「哈尔滨电表仪器厂发展历程」PDF | 地域史資料。ハルビンの工場・産業沿革。PDF内該当箇所を参照 | https://hrbzx.gov.cn/uploads/site2/20211118/70b5e86b00fd22ffdc7b04.pdf#page=271 |
 | B05 | 人民日报 1976-06-14 | ハルビン電表儀器工場のカメラ部門に関する同時代記事 | https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1976/06/1976-06-14.htm |
 | B06 | 人民日报 1988-03-06 | 蘇州企業に関する検索結果表示。本文ページの取得に至らず、検索スニペットのみ | https://cn.govopendata.com/renminribao/1988/03/06/2/ |
 | B08 | 國立臺灣歷史博物館「牡丹牌 MD-1 雙眼雙鏡頭反光相機」 | 収蔵品ページを取得できず、検索結果の表示のみ確認。個別の製造年・帰属を確定する根拠にしない | https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.028.0709 |
-| B09 | 南京市住房保障和房产局「南京光学仪器厂旧址」 | 自治体の建物・工場所在地紹介 | https://fcj.nanjing.gov.cn/ztzl/fwgl/jxdjzzs/202505/t20250528_5572074.html |
+| B09 | 南京市住房保障和房产局「南京光学仪器厂1号厂房」 | 自治体の建物・工場所在地紹介 | https://fcj.nanjing.gov.cn/ztzl/fwgl/jxdjzzs/202505/t20250528_5572074.html |
 | B10 | 原梦「基因相同的三个品牌国产老相机」《照相机》2018年第12期 | 専門誌記事。海門佳丽-1と上海205型等の製品関係 | https://m.fx361.com/news/2018/0225/13585452.html |
 | B11 | 《福州市志（第三册）》第一篇「机械冶金工业」第六节「“三资”企业」 | 福州市志。福州照相机工业公司等の合資関係、飛躍照相器材会社の清算停止を記録 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E7%A6%8F%E5%B7%9E%E5%B8%82%E5%BF%97%28%E7%AC%AC3%E5%86%8C%29/epub/ops/14.htm |
-| B12 | 江莉「往事如风：早期国产简易照相机的故事」《摄影世界》 | 専門誌記事。1958年長江牌の重慶二工場共同製造、友谊120カメラの大連製造者表記 | https://www.photoworld.com.cn/post/135547 |
+| B12 | 《摄影世界》「往事如风：早期国产简易照相机的故事」 | 専門誌記事。1958年長江牌の重慶二工場共同製造、友谊120カメラの大連製造者表記 | https://www.photoworld.com.cn/post/135547 |
 
 ### 公的・企業資料、収蔵資料、特許・回顧記事
 
@@ -103,7 +103,7 @@ S2・S4・S5・S6は市志・自治体・企業の別系統として扱える。
 | C03 | 湖北华中精密仪器有限公司「公司简介」 | 企業公式。現在の企業と旧238厂との関係に関する説明 | https://www.centercn.net.cn/about_info/3.html |
 | C04 | 「收藏国产AE轻便相机精品四绝」 | 参考网掲載記事。AE系簡易カメラの候補発見と製品説明 | https://m.fx361.com/news/2005/0429/24360514.html |
 | C05 | 中国実用新案 CN2256545Y | 特許公報。カメラ機構に関する図面・請求内容 | https://patentimages.storage.googleapis.com/cd/89/a5/c00cd62755cbf9/CN2256545Y.pdf |
-| C06 | 搜狐「北京608厂老职工回忆」 | 元従業員回顧記事。北京608厂のJG系列協業参加に関する補助情報 | https://www.sohu.com/a/800687638_121124427 |
+| C06 | 搜狐「北京刘红兵：北京608是什么厂？曾研制过大口径电影镜头你知道吗」 | 元従業員回顧記事。北京608厂のJG系列協業参加に関する補助情報 | https://www.sohu.com/a/800687638_121124427 |
 | D01 | 香港大学数字化资源「黄克竞照相机厂照片」 | デジタル収蔵写真。工場写真の記録。撮影年月は未確認 | https://digitalrepository.lib.hku.hk/catalog/1831hz01p |
 | D02 | 香港中华厂商联合会「黄克竞博士简介」 | 人物略歴。黄克競の企業・工業活動に関する補助資料 | https://www.cma.org.hk/uploads/ckfinder/files/z_CMA%20Historical%20Resource/Doc/Biography%20of%20Past%20Presidents/%E9%BB%83%E5%85%8B%E7%AB%B6%E5%8D%9A%E5%A3%AB%E7%B0%A1%E4%BB%8B.pdf |
 | D03 | 香港大学「O.B.E. Haking Wong」 | 1980年名誉学位紹介。黄克競の人物・事業背景 | https://www4.hku.hk/hongrads/tc/graduates/o-b-e-haking-wong |
