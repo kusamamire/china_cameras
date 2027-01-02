@@ -13,6 +13,7 @@
 - [Canon × 珠海](Canon_Zhuhai.md)
 - [Yashica / Kyocera × 東莞石龍](Yashica_Dongguan.md)
 - [Kodak × 海鸥 / 上海大海](Kodak_Seagull.md)
+- [台湾明腾工业 × 上海海鸥のデジタルカメラ協業](Taiwan_Mingteng_Seagull.md)
 - [Kodakの中国既存カメラ製造施設](Kodak_China_Camera_Facilities.md)
 - [香港宝源系 × 北京](Baoyuan_Beijing.md)
 - [台湾企業 × 青島青騰 / TOMA](Taiwan_TOMA_Qingdao.md)
